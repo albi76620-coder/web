@@ -1,0 +1,11 @@
+# Titre principal
+## Sous-titre
+### Titre niveau 3
+**Texte en gras**
+*Texte en italique*
+- Élément de liste
+- Autre élément
+1. Premier élément
+2. Deuxième élément
+[Lien](https://exemple.com)
+`code en ligne`
